@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Получить 200 рублей за установку Яндекс Браузера на Android</title>
+    <meta name="description" content="Установите Яндекс Браузер на Android и получите 200 рублей. Быстрая установка, автоматическое начисление бонуса через 7 дней. Акция действует на все Android устройства.">
+    <meta name="keywords" content="Яндекс Браузер Android, бонус 200 рублей, кэшбек Android, приложение браузер">
+    <meta property="og:title" content="200 рублей за установку Яндекс Браузера на Android">
+    <meta property="og:description" content="Установите браузер и получите 200 рублей. Бонус начисляется автоматически.">
+    <style>
+        :root {
+            --color-primary: #FF3D00;
+            --color-primary-dark: #E63900;
+            --color-text-primary: #0E1425;
+            --color-text-secondary: #65687D;
+            --color-bg: #FFFFFF;
+            --color-bg-light: #F5F5F5;
+            --color-success: #27AE60;
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 24px;
+            --spacing-lg: 32px;
+            --spacing-xl: 48px;
+            --spacing-2xl: 64px;
+            --radius: 8px;
+            --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            font-family: 'YS Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--color-text-primary);
+            background-color: var(--color-bg);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #FF3D00 0%, #FF6B35 100%);
+            color: white;
+            padding: var(--spacing-lg) var(--spacing-sm);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+        }
+
+        .header-nav {
+            display: flex;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            opacity: 0.9;
+            transition: opacity 0.2s;
+        }
+
+        .nav-link:hover {
+            opacity: 1;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #FF3D00 0%, #FF6B35 100%);
+            color: white;
+            padding: var(--spacing-2xl) var(--spacing-sm);
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 6vw, 48px);
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            line-height: 1.2;
+        }
+
+        .bonus-highlight {
+            background: rgba(255, 255, 255, 0.2);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius);
+            margin: var(--spacing-lg) 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .bonus-amount {
+            font-size: 48px;
+            font-weight: 700;
+            color: #FFD700;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .bonus-text {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+
+        .hero p {
+            font-size: clamp(16px, 3vw, 18px);
+            margin-bottom: var(--spacing-lg);
+            opacity: 0.95;
+        }
+
+        /* Main Content */
+        .main {
+            padding: var(--spacing-2xl) var(--spacing-sm);
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: var(--spacing-lg);
+            color: var(--color-text-primary);
+        }
+
+        .subsection-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin: var(--spacing-xl) 0 var(--spacing-md) 0;
+            color: var(--color-text-primary);
+        }
+
+        /* Steps Grid */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .step-card {
+            background: var(--color-bg-light);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius);
+            border-left: 4px solid var(--color-primary);
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #FF3D00 0%, #FF6B35 100%);
+            color: white;
+            border-radius: 50%;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .step-card h3 {
+            font-size: 18px;
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-text-primary);
+        }
+
+        .step-card p {
+            color: var(--color-text-secondary);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .feature-item {
+            background: white;
+            border: 1px solid #E8E8E8;
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+            align-items: center;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--color-primary);
+        }
+
+        .feature-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .feature-content {
+            width: 100%;
+        }
+
+        .feature-content h4 {
+            font-size: 16px;
+            margin-bottom: var(--spacing-xs);
+            color: var(--color-text-primary);
+        }
+
+        .feature-content p {
+            font-size: 13px;
+            color: var(--color-text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border: none;
+            border-radius: var(--radius);
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #FF3D00 0%, #FF6B35 100%);
+            color: white;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(255, 61, 0, 0.3);
+            display: block;
+            margin: var(--spacing-xl) 0;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #E63900 0%, #FF5722 100%);
+            box-shadow: 0 6px 16px rgba(255, 61, 0, 0.4);
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            margin: var(--spacing-2xl) 0;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: var(--spacing-md);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .faq-question {
+            padding: var(--spacing-lg);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            transition: background 0.3s;
+            font-weight: 600;
+            background: var(--color-bg-light);
+        }
+
+        .faq-question:hover {
+            background: #EEEEEE;
+        }
+
+        .faq-arrow {
+            transition: transform 0.3s;
+            font-size: 20px;
+            color: var(--color-primary);
+        }
+
+        .faq-arrow.open {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 var(--spacing-lg) var(--spacing-lg);
+            color: var(--color-text-secondary);
+            display: none;
+            font-size: 14px;
+            line-height: 1.7;
+            background: white;
+        }
+
+        .faq-answer.open {
+            display: block;
+        }
+
+        /* Info Box */
+        .info-box {
+            background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+            border-left: 4px solid var(--color-primary);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius);
+            margin: var(--spacing-xl) 0;
+        }
+
+        .info-box h4 {
+            color: #E63900;
+            margin-bottom: var(--spacing-sm);
+            font-size: 16px;
+        }
+
+        .info-box p {
+            color: var(--color-text-primary);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1A1A1A 0%, #2D2D2D 100%);
+            color: white;
+            padding: var(--spacing-lg) var(--spacing-sm);
+            text-align: center;
+            font-size: 13px;
+            opacity: 0.8;
+            margin-top: var(--spacing-2xl);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: var(--spacing-md);
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.2s;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-nav {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .bonus-amount {
+                font-size: 36px;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-item {
+                flex-direction: column;
+            }
+
+            .btn-primary {
+                padding: 12px 20px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">📱 Яндекс Браузер Android</div>
+            <nav class="header-nav">
+                <a href="#steps" class="nav-link">Как получить</a>
+                <a href="#features" class="nav-link">Возможности</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Получите 200 рублей за установку</h1>
+            <div class="bonus-highlight">
+                <div class="bonus-amount">200 ₽</div>
+                <div class="bonus-text">За установку на Android</div>
+            </div>
+            <p>Скачайте Яндекс Браузер и получите вознаграждение за 7 дней активного использования</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Steps Section -->
+            <section id="steps">
+                <h2 class="section-title">Как получить бонус в 3 шага</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Скачайте браузер</h3>
+                        <p>Нажмите кнопку ниже и установите Яндекс Браузер из Google Play через специальную партнерскую ссылку</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>Используйте 7 дней</h3>
+                        <p>Открывайте браузер ежедневно хотя бы на 1 минуту в течение недели для активации бонуса</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Получите деньги</h3>
+                        <p>200 рублей автоматически поступят на ваш Яндекс ID за 7-14 дней</p>
+                    </div>
+                </div>
+
+                <a href="https://yandex.ru/project/browser/bonus/multioffer/affiliate_4prod?source=pWRP8eS1VsC2X59560&partner_string=P89XvN11U6RuE47077&cliddbro=14436247&clidmbro=14436248&cliddefault=14436249&clidpp=14436253" class="btn btn-primary" target="_blank">🔗 СКАЧАТЬ ЯНДЕКС БРАУЗЕР ЗА 200 ₽</a>
+            </section>
+
+            <!-- Info Box -->
+            <div class="info-box">
+                <h4>⚡ Важно!</h4>
+                <p>Используйте только официальную ссылку выше для активации бонуса. Бонус начисляется автоматически после 7 дней активного использования браузера.</p>
+            </div>
+
+            <!-- Features Section with Images -->
+            <section id="features">
+                <h2 class="section-title">Почему Яндекс Браузер на Android?</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/d70ef983-039f-4bfd-a5df-4f5bed41a407" alt="Нейрозащита" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Нейрозащита</h4>
+                            <p>Защита от вирусов и фишинга в реальном времени</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/43039bcb-7c64-4eb7-ac00-be8600c757cc" alt="Помощник Алиса" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Помощник Алиса</h4>
+                            <p>Голосовой поиск и умные рекомендации</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/1d23ac6b-ff24-40dd-b168-6e1860950423" alt="Пересказ видео" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Пересказ видео</h4>
+                            <p>Узнайте суть видео без просмотра целиком</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/5b441a77-37b9-43c9-8caf-17bcb05a95a4" alt="Отзывы товаров" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Отзывы товаров</h4>
+                            <p>Читайте отзывы перед покупкой онлайн</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/26fed092-097c-4d02-a52d-b03c20c482cd" alt="Быстрый перенос" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Супербыстрый</h4>
+                            <p>Мгновенная загрузка страниц на медленном интернете</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/8faf0d07-2fa2-4e75-8d09-38b6ab65330e" alt="Кэшбек" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Кэшбек</h4>
+                            <p>Возврат денег при покупках через Яндекс Маркет</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conditions Section with Images -->
+            <section>
+                <h2 class="section-title">Условия получения бонуса</h2>
+                <div class="features-grid" style="margin-bottom: var(--spacing-xl);">
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/9fd488e5-3dd5-4718-9745-9a7f1db574e6" alt="Устройства" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Устройства</h4>
+                            <p>Все Android от версии 7.0 и выше</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/74521e85-1a3a-4f54-8ffc-563e8ff6de2f" alt="Поиск с Алисой" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Срок использования</h4>
+                            <p>7 дней активного использования браузера</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/296412" alt="Вопросы" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Минимум действий</h4>
+                            <p>Открывайте браузер хотя бы 1 минуту в день</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/5ab809d0-7d56-45a0-9fdd-8755e7ad64bc" alt="Режим агента" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Вывод денег</h4>
+                            <p>На счет мобильного телефона</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/e51820d8-81a5-4d9d-b78f-a609b7cb2c58" alt="Живые голоса" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Сумма бонуса</h4>
+                            <p>200 рублей за первую установку</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/da59b441-3522-4edb-ad58-3dedce4d6b88" alt="Логотип Яндекс" class="feature-image">
+                        <div class="feature-content">
+                            <h4>Начисление</h4>
+                            <p>Через 7-14 дней после выполнения условий</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section id="faq" class="faq-section">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Кто может участвовать в акции?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">Все пользователи с Android 7.0 и выше, у которых есть аккаунт Яндекс ID. Достаточно установить браузер через официальную партнерскую ссылку.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Когда придут деньги после установки?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">200 рублей начисляются автоматически через 7-14 дней после выполнения условий. Условие: 7 дней активного использования браузера (открывайте хотя бы раз в день на 1 минуту).</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Что значит "активное использование"?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">Открывайте Яндекс Браузер ежедневно хотя бы на 1 минуту в течение 7 дней подряд. Можно просто открыть браузер, посмотреть главную страницу и закрыть. Системе нужно увидеть регулярное использование.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Можно ли вывести 200 рублей на карту?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">Нет. Деньги можно вывести на счет мобильного телефона.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Нужно ли удалять браузер после получения бонуса?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">Нет! После получения бонуса вы полностью владеете браузером и можете продолжать его использовать. Никаких ограничений нет.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Почему не начисляется бонус?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">Убедитесь, что: 1) вы установили браузер через официальную ссылку выше; 2) используете браузер ежедневно в течение 7 дней; 3) у вас есть активный аккаунт Яндекс ID. Бонус может начисляться до 14 дней.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Можно ли получить бонус несколько раз?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">Обычно 1 бонус на одно устройство. Если у вас несколько Android устройств, вы можете установить браузер на каждое и получить по 200 рублей на каждое.</div>
+                </div>
+            </section>
+
+            <!-- Final CTA -->
+            <section style="background: linear-gradient(135deg, #FF3D00 0%, #FF6B35 100%); color: white; padding: var(--spacing-2xl) var(--spacing-sm); border-radius: var(--radius); text-align: center; margin: var(--spacing-2xl) 0;">
+                <h2 style="font-size: 28px; margin-bottom: var(--spacing-md);">Готовы получить 200 рублей?</h2>
+                <p style="font-size: 16px; margin-bottom: var(--spacing-lg); opacity: 0.95;">Скачивайте сейчас и используйте браузер неделю!</p>
+                <a href="https://yandex.ru/project/browser/bonus/multioffer/affiliate_4prod?source=pWRP8eS1VsC2X59560&partner_string=P89XvN11U6RuE47077&cliddbro=14436247&clidmbro=14436248&cliddefault=14436249&clidpp=14436253" class="btn btn-primary" style="background: white; color: #FF3D00; margin: 0 auto; width: auto;" target="_blank">📥 СКАЧАТЬ ИЗ GOOGLE PLAY</a>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="https://yandex.ru/legal/browser_agreement/">Лицензионное соглашение</a>
+            <a href="https://yandex.ru/support/">Служба поддержки</a>
+            <a href="https://yandex.ru/privacy/">Политика конфиденциальности</a>
+        </div>
+        <p>Партнер Яндекс Браузера. Реклама. &copy; 2026. Все права защищены.</p>
+    </footer>
+
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const arrow = element.querySelector('.faq-arrow');
+            
+            document.querySelectorAll('.faq-answer.open').forEach(item => {
+                if (item !== answer) {
+                    item.classList.remove('open');
+                    item.previousElementSibling.querySelector('.faq-arrow').classList.remove('open');
+                }
+            });
+            
+            answer.classList.toggle('open');
+            arrow.classList.toggle('open');
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
